@@ -1,19 +1,15 @@
 # JavaFX Calculator Application
 
-![Java](https://img.shields.io/badge/Java-17-blue)
-![JavaFX](https://img.shields.io/badge/JavaFX-GUI-green)
-![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
-
-
 ## Project Description
 
-This project is a desktop calculator application developed using JavaFX. It provides a simple and intuitive graphical user interface (GUI) for performing basic arithmetic operations.
+This project is a desktop calculator application developed using **JavaFX**. It provides a simple and intuitive graphical user interface (GUI) for performing basic arithmetic operations.
 
 The application is designed for educational purposes and demonstrates the use of JavaFX components, event handling, and layout management.
 
 ## Key Features
 
 ✔ Clean and responsive user interface
+
 ✔ Supports basic operations:
 
 * Addition
@@ -22,8 +18,11 @@ The application is designed for educational purposes and demonstrates the use of
 * Modulus
 
 ✔ Decimal number input support
+
 ✔ Error handling (division by zero)
+
 ✔ Clear button (C) to reset input
+
 ✔ Real-time display updates
 
 ## User Interface
@@ -96,6 +95,7 @@ java CalculatorApp
 ## Author Information
 
 Name: Sohana Sinthia Rahman
+
 ID: 0802510105101017
 
 ## License
@@ -109,4 +109,3 @@ This project helped in understanding:
 * JavaFX UI design
 * Event-driven programming
 * Basic application structure in Java
-
